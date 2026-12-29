@@ -1,30 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="MOUHCIN, written in zellige tiles on a contribution grid">
-</picture>
+<p><img src="assets/board.svg" width="100%" alt="Circuit board with a chip marked MO1726, Mouhcin Lahrech, full-stack. React, JavaScript and HTML + CSS on one side; Java, Spring Boot, MySQL and Docker on the other."></p>
 
-# Mouhcin Lahrech
-
-**Full-stack developer in Morocco.** I build web apps from the database up: Java and Spring Boot behind, React in front, Docker around both.
+**I'm a full-stack developer in Morocco.** I build the whole path of a request: React in the browser, Spring Boot on the server, MySQL behind it, Docker around it.
 
 [LinkedIn](https://www.linkedin.com/in/mouhcin-lahrech-425a8424b) · [mouhcin.lahrech.dev@gmail.com](mailto:mouhcin.lahrech.dev@gmail.com) · [YouTube](https://www.youtube.com/c/momonft)
 
-<details>
-<summary><b>فين كاينة المختلفة؟</b> &nbsp;One tile in my name is not like the others.</summary>
-<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/answer-dark.svg">
-  <img src="assets/answer-light.svg" width="200" align="left" alt="The letter H, with its five-pointed tile highlighted">
-</picture>
-
-Right leg of the H, third row down. Every other tile has eight points, this one has five.
-
-Finding the odd one out is also the whole idea of [Spot Duel](https://github.com/mo1726/spot-duel), the first project below.
-
-<br clear="left">
-</details>
-
-## Things I built
+## Projects
 
 <img src="assets/spot-duel.svg" width="112" align="left" alt="">
 
@@ -66,9 +46,9 @@ A freelance job: an online cosmetics shop in English and Arabic, with orders, co
 
 <br clear="left">
 
-## What I work with, and where to see it
+## Stack
 
-| | Tools | Code |
+| | Tools | Used in |
 |:--|:--|:--|
 | **Backend** | Java, Spring Boot, Spring Security, JPA | [Elitfit](https://github.com/mo1726/Elitfit-Backend), [Marketplace](https://github.com/mo1726/servicemarketplace_Backend), [TaskFlow](https://github.com/mo1726/TaskFlow) |
 | **Frontend** | React, JavaScript, HTML, CSS | [Spot Duel](https://github.com/mo1726/spot-duel), [Truck Expense](https://github.com/mo1726/truck-expense-platform) |
@@ -77,9 +57,8 @@ A freelance job: an online cosmetics shop in English and Arabic, with orders, co
 
 Also PHP for client sites and Python for automation. Right now I'm learning CI/CD and going deeper into Spring Security.
 
-<br>
+## Send me a signal
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" width="100%" alt="Contribution squares gradually cut into zellige stars">
-</picture>
+I'm on [LinkedIn](https://www.linkedin.com/in/mouhcin-lahrech-425a8424b) and at [mouhcin.lahrech.dev@gmail.com](mailto:mouhcin.lahrech.dev@gmail.com).
+
+<p><img src="assets/salam.svg" width="100%" alt="A clock line, a data line and five decoded bytes that spell SALAM"></p>
