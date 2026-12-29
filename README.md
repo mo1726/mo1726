@@ -6,7 +6,7 @@
 
 ## Projects
 
-<img src="assets/spot-duel.svg" width="112" align="left" alt="">
+<img src="assets/led-spot-duel.svg" width="112" align="left" alt="">
 
 **[Spot Duel](https://github.com/mo1726/spot-duel)**<br>
 A two-player browser game in Darija. Share a room code, look at four pictures, find the one that doesn't belong. 20 rounds, 5 minutes, and the server checks every answer.<br>
@@ -14,7 +14,7 @@ A two-player browser game in Darija. Share a room code, look at four pictures, f
 
 <br clear="left">
 
-<img src="assets/marketplace.svg" width="112" align="left" alt="">
+<img src="assets/led-marketplace.svg" width="112" align="left" alt="">
 
 **[Service Marketplace](https://github.com/mo1726/servicemarketplace_Backend)**<br>
 The API behind a marketplace where providers list services and customers book and review them. Admins approve the ads. Docker Compose sets up the app and its database.<br>
@@ -22,7 +22,7 @@ The API behind a marketplace where providers list services and customers book an
 
 <br clear="left">
 
-<img src="assets/elitfit.svg" width="112" align="left" alt="">
+<img src="assets/led-elitfit.svg" width="112" align="left" alt="">
 
 **[Elitfit](https://github.com/mo1726/Elitfit-Backend)**<br>
 A gym's back office in 60 endpoints: classes, bookings, memberships, diet plans and progress, with separate access for admins, trainers and members.<br>
@@ -30,7 +30,7 @@ A gym's back office in 60 endpoints: classes, bookings, memberships, diet plans 
 
 <br clear="left">
 
-<img src="assets/truck-expense.svg" width="112" align="left" alt="">
+<img src="assets/led-truck-expense.svg" width="112" align="left" alt="">
 
 **[Truck Expense Platform](https://github.com/mo1726/truck-expense-platform)**<br>
 Income and expenses for a trucking business, on a dashboard with charts. Transactions export to CSV, Excel or PDF.<br>
@@ -38,7 +38,7 @@ Income and expenses for a trucking business, on a dashboard with charts. Transac
 
 <br clear="left">
 
-<img src="assets/bloom.svg" width="112" align="left" alt="">
+<img src="assets/led-bloom.svg" width="112" align="left" alt="">
 
 **[Bloom Cosmetic](https://github.com/mo1726/bloom-cosmetic-ecommerce)**<br>
 A freelance job: an online cosmetics shop in English and Arabic, with orders, coupons, customer reviews and an order report sent by email.<br>
